@@ -1,6 +1,7 @@
 // Ricky Robson Jr
 // CIS 1202 501
-
+#ifndef VEHICLE_H
+#define VEHICLE_H
 #include <string>
 using namespace std;
 
@@ -18,3 +19,4 @@ public:
 	void displayInfo() const;
 
 };
+#endif

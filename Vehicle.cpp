@@ -1,4 +1,4 @@
-// Ricky Robson
+// Ricky Robson Jr
 // CIS 1202 501
 #include "Vehicle.h"
 #include <iostream>
