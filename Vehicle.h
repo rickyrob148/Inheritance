@@ -15,6 +15,6 @@ public:
 	int getYear();
 	void setManufacturer(string);
 	void setYear(int);
-	void displayInfo();
+	void displayInfo() const;
 
 };
