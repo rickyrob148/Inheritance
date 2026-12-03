@@ -12,8 +12,8 @@ private:
 	int year;
 public:
 	Vehicle(string, int);
-	string getManufacturer();
-	int getYear();
+	string getManufacturer() const;
+	int getYear() const;
 	void setManufacturer(string);
 	void setYear(int);
 	void displayInfo() const;

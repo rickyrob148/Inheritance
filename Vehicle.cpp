@@ -8,8 +8,8 @@ Vehicle::Vehicle(string m, int y) {
 	manufacturer = m;
 	year = y;
 }
-string Vehicle::getManufacturer() { return manufacturer; }
-int Vehicle::getYear() { return year; }
+string Vehicle::getManufacturer() const { return manufacturer; }
+int Vehicle::getYear() const { return year; }
 void Vehicle::setManufacturer(string m) { manufacturer = m; }
 void Vehicle::setYear(int y) { year = y; }
 void Vehicle::displayInfo() const {
